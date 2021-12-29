@@ -11,7 +11,7 @@ Host *
   IdentityFile ~/.ssh/id_ed25519
 ```
 
-4. Adding Apple support: `ssh-add -K ~/.ssh/id_ed25519`, make sure to change the file name.
+4. Adding Apple support: `ssh-add -K ~/.ssh/id_ed25519` (macOS Monterey suggest you to use `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` instead), make sure to change the file name.
 5. Ready to copy paste the SSH key on GitHub, or any website or client you're going to use SSH for auth / git clone. Run `pbcopy < ~/.ssh/id_ed25519.pub`, make sure to change the file name.
 6. Paste to add SSH key on the website / client.
 
